@@ -1,0 +1,196 @@
+# Traduction réalisée par Caranud (https://steamcommunity.com/id/Caranud/)
+# Version de mod : 0.6 [05/11/25]
+# Version de jeu : 1.0.2
+# Date de la dernière traduction : 16/11/2025
+# Note de Caranud : n’hésitez pas à reprendre cette traduction si je ne suis plus actif et disponible depuis un moment ! :) Je suis également sur le serveur Discord (https://discord.com/invite/HSvuUuA).
+
+[item]
+LogicBench=Station de câblage
+LogicBenchTier2=Station de câblage reforgée
+LogicBenchTier3=Station de câblage mystique
+LogicBenchTier4=Station de câblage immaculée
+wireRemote=Télécommande distancielle
+anyarrowtrap=Piège à flèche (tous)
+anyflametrap=Piège à flamme (tous)
+anyvoidtrap=Piège du vide (tous)
+
+[itemtooltip]
+placetippath=Ne peut être placé que sur des cases correspondantes
+remotechanneltip=Canal actif : §#00B715<channel>
+remotetip1=[input=mouse1] Changer de canal
+remotetip2=[input=mouse2] Changer l'état du fil
+wiredtip=Envoie un signal lorsqu'il est ouvert
+openLED=Après placement, utilisez [input=mouse2] pour ouvrir les paramètres de la LED
+wrenchgrid=[input=mouse2] Changer la grille de placement des fils
+
+[deaths]
+cannontrapname=Piège à boulets de canon
+
+[tech]
+LOGICBENCH=Station de câblage
+LOGICBENCH2=Station de câblage reforgée
+LOGICBENCH3=Station de câblage mystique
+LOGICBENCH4=Station de câblage immaculée
+
+[object]
+storageboxTrapped=Coffre piégé
+demonchestTrapped=Coffre démoniaque piégé
+oakchestTrapped=Coffre en chêne piégé
+sprucechestTrapped=Coffre en sapin piégé
+pinechestTrapped=Coffre en pin piégé
+palmchestTrapped=Coffre en palmier piégé
+maplechestTrapped=Coffre en érable piégé
+birchchestTrapped=Coffre en bouleau piégé
+dungeonchestTrapped=Coffre de donjon piégé
+bonechestTrapped=Coffre en os piégé
+deadwoodchestTrapped=Coffre en bois mort piégé
+
+LogicBench=Station de câblage
+LogicBenchTier2=Station de câblage reforgée
+LogicBenchTier3=Station de câblage mystique
+LogicBenchTier4=Station de câblage immaculée
+
+deadwoodpressureplate=Plaque de pression en bois mort
+pinepressureplate=Plaque de pression en pin
+woodpathpressureplate=Plaque de pression du chemin en bois
+palmpressureplate=Plaque de pression en palmier
+bamboopressureplate=Plaque de pression en bambou
+stonebrickpressureplate=Plaque de pression en briques de pierre
+stonetiledpressureplate=Plaque de pression en carreaux de pierre
+stonepathpressureplate=Plaque de pression du chemin en pierre
+snowstonebrickpathpressureplate=Plaque de pression du chemin en briques de pierre des neiges
+snowstonepathpressureplate=Plaque de pression du chemin en pierre des neiges
+sandstonebrickpathpressureplate=Plaque de pression du chemin en briques de grès
+sandstonepathpressureplate=Plaque de pression du chemin en grès
+strawpressureplate=Plaque de pression en paille
+snowstonebrickpressureplate=Plaque de pression du chemin en briques de pierre du marais
+swampstonebrickpressureplate=Plaque de pression en briques de sable
+sandstonebrickpressureplate=Plaque de pression en briques de pierre profonde
+sandbrickpressureplate=Plaque de pression en carreaux de pierre profonde
+deepstonebrickpressureplate=Plaque de pression en briques de pierre des neiges profonde
+deepstonetiledpressureplate=Plaque de pression en briques de pierre du marais profond
+deepsnowstonebrickpressureplate=Plaque de pression du chemin en pierre du marais
+deepswampstonebrickpressureplate=Plaque de pression en briques de pierre du marais profond
+swampstonepathpressureplate=Plaque de pression du chemin en pierre du marais
+spidercobbletilepressureplate=Plaque de pression en pavés d’araignée
+spidercastlepressureplate=Plaque de pression du château araignée
+spidercastlecarpetpressureplate=Plaque de pression sur tapis du château araignée
+slimerocktilepressureplate=Plaque de pression en roche gélatineuse
+ancientruinpressureplate=Plaque de pression des ruines anciennes
+cryptpathpressureplate=Plaque de pression du chemin de la crypte
+darkmoonpathpressureplate=Plaque de pression du chemin de la Lune sombre
+darkfullmoonpathpressureplate=Plaque de pression du chemin de la Pleine Lune sombre
+dawnpathpressureplate=Plaque de pression du chemin de l’aube
+lavapathpressureplate=Plaque de pression du chemin de lave
+moonpathpressureplate=Plaque de pression du chemin lunaire
+
+cannonballtrap=Piège à boulets de canon
+
+ancientruinwallflametrap=Piège à flammes du mur des ruines anciennes
+ancientruinwallvoidtrap=Piège du mur des ruines anciennes du Vide
+ancientruinwallcannonballtrap=Piège à boulets du mur des ruines anciennes
+
+palmwalltrap=Mur en palmier avec <trap>
+pinewalltrap=Mur en pin avec <trap>
+bamboowalltrap=Mur en bambou avec <trap>
+brickwalltrap=Mur en briques avec <trap>
+dawnwalltrap=Mur de l’aube avec <trap>
+duskwalltrap=Mur du crépuscule avec <trap>
+cryptwalltrap=Mur de crypte avec <trap>
+ancientruinwalltrap=Mur des ruines anciennes avec <trap>
+
+[itemcategory]
+arrowtrap=Pièges à flèches
+flametrap=Pièges à flammes
+voidtrap=Pièges du vide
+sawtrap=Pièges à scie
+floortrap=Pièges au sol
+cannonballtrap=Pièges à boulets
+pressureplate=Plaques de pression
+triggers=Déclencheurs
+logic=Logique
+deco=Interactif
+other=Autres
+tools=Outils
+logiccalculators=Calculateurs logiques
+logicsensors=Capteurs logiques
+logicactivators=Activateurs logiques
+
+[logicgate]
+soundgate=Activateur sonore
+sensorgate=Détecteur de monstre
+buffergate=Amplificateur tampon
+delaygate=Calculateur de délai
+countergate=Calculateur de décompte
+timergate=Temporisateur
+xnorgate=Opérateur de coïncidence (XNOR)
+
+timeGate=Détecteur horaire
+storageGate=Détecteur de stockage
+lightGate=Détecteur de lumière
+weatherGate=Détecteur météorologique
+projectileGate=Détecteur de projectile
+fakewallGate=Activateur d’ouverture murale
+
+[ui]
+null=
+value=<value>
+channel=Canal
+ledpanelheader=Panneau LED
+SensorLabel=Paramètres du détecteur
+timeSensorLabel=Paramètres du détecteur
+hourrange=Heure :
+hourvalue=Heure : <hour>
+minuterange=Minute :
+minutevalue=Minute : <minute>
+timeinverted=Inverser la sorti
+storageSensorLabel=Sortis
+redslots=Valeur rouge :
+redslotsvalue=<redslotsvalue>
+greenslots=Valeur verte :
+greenslotsvalue=<greenslotsvalue>
+blueslots=Valeur bleue:
+blueslotsvalue=<blueslotsvalue>
+yellowslots=Valeur jaune:
+yellowslotsvalue=<yellowslotsvalue>
+lightSensorLabel=Paramètres du détecteur
+lightrange=Niveau de lumière :
+lightvalue=Niveau de lumière : <light>
+lightrangecurrent=Niveau de lumière actuel : <lightLevel>
+lightrangenote=Réouvrez la fenêtre pour actualiser le niveau d'éclairage actuel.
+lightlogictip=Émet un signal lorsque le niveau d'éclairage est égal ou supérieur au niveau défini.\n\Émet un signal inversé lorsque le niveau d'éclairage est inférieur au niveau défini.
+storagelogictip=Émet un signal lorsque le conteneur a atteint le nombre de slots défini.\n\nÉmet un signal inversé lorsque le conteneur a moins de slots remplis que le nombre défini.
+timelogictip=Émet un signal lorsque l'heure actuelle est égale ou supérieure à l'heure définie.\n\nmet un signal inversé lorsque l'heure actuelle est inférieure au niveau défini.
+fakewalllogictip=Masque le mur sur lequel il est placé lorsque le signal d'entrée est actif. \n\nInversé masque le mur sur lequel il est placé si le signal d'entrée n'est pas actif.
+wallSensorLabel=Paramètres de l'activateur
+weatherSensorLabel=Paramètres du capteur
+weatherlogictip=Émet un signal lorsqu'il pleut ou qu'il neige.\n\nÉmet un signal inversé lorsqu'il ne pleut pas ou qu'il ne neige pas.
+ProjPlayer=Joueur
+ProjMob=Créatures
+ProjTrap=Pièges
+ProjDamage=Dégâts
+ProjOther=Autres
+projectilelogictip=Émet un signal si un projectile se trouve à portée.\n\n"Joueur" sont des joueurs humains.\n"Créatures" regroupe toutes les créatures hors personnages joueurs.\n"Pièges" concerne tous les pièges.\n"Dégâts" fait référence à tous les projectiles pouvant occasionner des dégâts\n"Autres" pour tous les autres dégâts\n\nÉmet un sigal inversé JUSQU’À ce qu’un projectile soit détecté à portée.
+LEDRed=Sortie rouge
+LEDGreen=Sortie verte
+LEDBlue=Sortie blue
+LEDYellow=Sortie jaune
+ledlogictip=Affiche une couleur en fonction de l'entrée définie.\n\nSi plusieurs entrées sont actives, les couleurs s'affichent par ordre décroissant.
+
+
+andgatelogictip=Émet un signal ("AND") si TOUTES les entrées sont actives.
+nandgatelogictip=Émet un signal ("NAND") SAUF si TOUTES les entrées sont actives.
+orgatelogictip=Émet un signal ("OR") si N'IMPORTE QUELLE entrée est active.
+norgatelogictip=Émet un signal ("NOR") si TOUTES les entrées sont désactivées.
+xorgatelogictip=Émet un signal ("XOR") si UN SEUL signal est activé.
+buffergatelogictip=Émet un signal après un délai défini suivant l'activation du signal d'entrée.\n\nContinue d'émettre le signal pendant un délai défini après la désactivation du signal d'entrée.\ n\nContrairement aux délais, les tampons s'activent même si le signal d'entrée est désactivé avant que le signal de sortie ne soit activé.
+countergatelogictip=Émet un signal lorsque la valeur définie atteint la valeur actuelle. Se réinitialise à 0 après avoir dépassé la valeur maximale.\n\nLe signal « Augmenter » augmente la valeur.\nLe signal « Diminuer » diminue la valeur.\nLe signal « Réinitialiser » réinitialise la valeur.
+countercurrent=Valeur actuelle
+countercurrentvalue=<value>
+timergatelogictip=Émet un signal à intervalles réguliers si une entrée est activée.
+soundgatelogictip=Lit le son sélectionné lorsqu'un signal est activé.
+delaygatelogictip=Émet un signal après un délai défini. n\nContinue à émettre le signal pendant un temps défini après que le signal d'entrée est désactivé.\n\nContrairement aux tampons, les délais ne s'activent pas si le signal d'entrée est désactivé avant que le signal de sortie ne soit activé.
+SRlatchgatelogictip=Continue à émettre un signal une fois que le signal « Activer » est activé.\n\nSi le signal « Activer » est désactivé, le signal « Réinitialiser » désactive la sortie.\n\nSi le signal « Activer » est activé, le signal « Réinitialiser » désactive la sortie jusqu'à ce que le signal « Réinitialiser » soit désactivé.
+sensorgatelogictip=Émet un signal si une créature valide se trouve à portée.\n\nLes « joueurs » sont des joueurs humains.\n\nLes « créatures hostiles » sont tous les mobs qui attaquent les joueurs/PNJ dès qu'ils les voient.\n\nLes « créatures amicales » sont tous les mobs qui n'attaquent pas les joueurs/PNJ dès qu'ils les voient.
+TFlipFlopgatelogictip=Bascule entre les sorties chaque fois qu'un signal d'entrée est activé.
+xnorgatelogictip=Émet un signal si toutes les entrées sont identiques (activées/désactivées).
